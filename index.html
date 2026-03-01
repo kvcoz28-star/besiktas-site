@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Beşiktaş JK Fan Site</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:black;
+color:white;
+scroll-behavior:smooth;
+}
+
+header{
+background:linear-gradient(90deg,black,gray);
+padding:30px;
+text-align:center;
+}
+
+nav{
+background:#111;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+nav a:hover{
+color:gray;
+}
+
+section{
+padding:60px 20px;
+text-align:center;
+}
+
+.card{
+background:#111;
+padding:20px;
+margin:20px;
+border-radius:15px;
+display:inline-block;
+width:250px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+background:#222;
+}
+
+button{
+padding:12px 20px;
+background:white;
+border:none;
+cursor:pointer;
+font-weight:bold;
+}
+
+button:hover{
+background:gray;
+}
+
+footer{
+background:#111;
+padding:30px;
+text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🦅 Beşiktaş Jimnastik Kulübü</h1>
+<p>Şerefimizle Oynar Hakkımızla Kazanırız</p>
+</header>
+
+<nav>
+<a href="#stadium">Stadyum</a>
+<a href="#kadro">Kadro</a>
+<a href="#kupalar">Kupalar</a>
+<a href="#haber">Haberler</a>
+<a href="#magaza">Mağaza</a>
+</nav>
+
+<section id="stadium">
+<h2>🏟️ Tüpraş Stadyumu</h2>
+<p>Beşiktaş'ın evi İstanbul'da yer almaktadır.</p>
+<img src="https://www.google.com/search?sca_esv=00ba28ae3e54f93e&rlz=1C1CHZN_trTR942TR942&sxsrf=ANbL-n4DCbhHtemrJ5cNoCvzOAkP00q-Zg:1772361885568&udm=2&fbs=ADc_l-Yk7dC9rTocjjwI5T_IO7ZXgdRLhUG8pk-pM063RkPlLfa8y8TDcNYX0oihjHX-_ganfgvKw4Arprzp3GfoFhE8IEfk9CyNwWa_QaIwWTPAt-wmTjXvePJ1hm6GZhYdyW4pgi1inYg3f9l3DZKJOSZhqRGPxWRMWo0aahRvXSiagQ0538XciXOLH4noHtwuyvfnaMyeKRA4EdIV-0uXNsWkkjZi4WjzLaxom_xwUWjVUiU0EMNYRu39Mjhmdme38JVcFMed&q=t%C3%BCpra%C5%9F+stadyumu&sa=X&ved=2ahUKEwj5--jEwv6SAxURQfEDHc2-JzMQtKgLegQIFRAB&biw=1366&bih=633&dpr=1#sv=CAMSVhoyKhBlLVQ5dDVRZFlNOEtVUk1NMg5UOXQ1UWRZTThLVVJNTToOeTE3ZDJ2bUw5bXdZWU0gBCocCgZtb3NhaWMSEGUtVDl0NVFkWU04S1VSTU0YADABGAcgsKiknAowAkoIEAIYAiACKAI" width="70%">
+</section>
+
+<section id="kadro">
+<h2>👥 Takım Kadrosu</h2>
+
+<div class="card">
+<h3>Kaleci</h3>
+<p>Oyuncu 1</p>
+</div>
+
+<div class="card">
+<h3>Forvet</h3>
+<p>Oyuncu 2</p>
+</div>
+
+<div class="card">
+<h3>Orta Saha</h3>
+<p>Oyuncu 3</p>
+</div>
+
+</section>
+
+<section id="kupalar">
+<h2>🏆 Kupalar</h2>
+<p>Süper Lig Şampiyonluğu</p>
+<p>Türkiye Kupası</p>
+<p>Süper Kupa</p>
+</section>
+
+<section id="haber">
+<h2>📰 Son Haber</h2>
+<p>Beşiktaş yeni sezon hazırlıklarına başladı.</p>
+<button onclick="alert('Daha fazla haber yakında!')">Devamını Oku</button>
+</section>
+
+<section id="magaza">
+<h2>🛒 Mağaza</h2>
+
+<div class="card">
+<h3>Forma</h3>
+<p>799₺</p>
+<button>Sepete Ekle</button>
+</div>
+
+<div class="card">
+<h3>Atkı</h3>
+<p>199₺</p>
+<button>Sepete Ekle</button>
+</div>
+
+</section>
+
+<section>
+<h2>🎵 Marş</h2>
+<button onclick="playAnthem()">Marşı Çal</button>
+</section>
+
+<footer>
+<p>© 2026 Beşiktaş Fan Site</p>
+</footer>
+
+<script>
+function playAnthem(){
+alert("Beşiktaş Marşı 🎵 (Gerçek ses dosyası ekleyebilirsin)");
+}
+</script>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beşiktaş JK Pro Fan Site</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#000;
+color:white;
+transition:0.3s;
+}
+
+.darkmode{
+background:white;
+color:black;
+}
+
+header{
+background:linear-gradient(90deg,#000,#444);
+padding:30px;
+text-align:center;
+animation:fadeIn 2s;
+}
+
+@keyframes fadeIn{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+nav{
+background:#111;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+}
+
+section{
+padding:60px 20px;
+text-align:center;
+}
+
+.card{
+background:#111;
+padding:20px;
+margin:20px;
+border-radius:15px;
+display:inline-block;
+width:250px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.1);
+background:#222;
+}
+
+button{
+padding:10px 20px;
+margin:5px;
+cursor:pointer;
+border:none;
+font-weight:bold;
+}
+
+.eagle{
+font-size:60px;
+animation:fly 3s infinite alternate;
+}
+
+@keyframes fly{
+from{transform:translateY(0);}
+to{transform:translateY(-20px);}
+}
+
+footer{
+background:#111;
+padding:30px;
+text-align:center;
+}
+
+@media(max-width:600px){
+.card{width:90%;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🦅 Beşiktaş JK</h1>
+<p>Şerefimizle Oynar Hakkımızla Kazanırız</p>
+<div class="eagle">🦅</div>
+<button onclick="toggleMode()">🌙 Mod Değiştir</button>
+</header>
+
+<nav>
+<a href="#kadro">Kadro</a>
+<a href="#skor">Canlı Skor</a>
+<a href="#magaza">Mağaza</a>
+<a href="#sayac">Geri Sayım</a>
+</nav>
+
+<section id="kadro">
+<h2>👥 Kadro</h2>
+<div class="card"><h3>Kaleci</h3><p>Oyuncu A</p></div>
+<div class="card"><h3>Defans</h3><p>Oyuncu B</p></div>
+<div class="card"><h3>Forvet</h3><p>Oyuncu C</p></div>
+</section>
+
+<section id="skor">
+<h2>📊 Canlı Skor Simülasyonu</h2>
+<h3>Beşiktaş <span id="bjk">0</span> - 0 Rakip</h3>
+<button onclick="goal()">Gol At ⚽</button>
+</section>
+
+<section id="magaza">
+<h2>🛒 Mağaza</h2>
+<div class="card">
+<h3>Forma</h3>
+<p>799₺</p>
+<button onclick="addCart()">Sepete Ekle</button>
+</div>
+<p>Sepet: <span id="cart">0</span> ürün</p>
+</section>
+
+<section id="sayac">
+<h2>⏳ Maça Kalan Süre</h2>
+<h3 id="countdown"></h3>
+</section>
+
+<footer>
+<p>© 2026 Beşiktaş Fan Site</p>
+</footer>
+
+<script>
+function toggleMode(){
+document.body.classList.toggle("darkmode");
+}
+
+let bjkScore=0;
+function goal(){
+bjkScore++;
+document.getElementById("bjk").innerText=bjkScore;
+alert("GOOOLLLL 🦅🔥");
+}
+
+let cart=0;
+function addCart(){
+cart++;
+document.getElementById("cart").innerText=cart;
+alert("Sepete eklendi 🛒");
+}
+
+// Geri Sayım
+let countDate = new Date();
+countDate.setDate(countDate.getDate()+5);
+
+setInterval(function(){
+let now = new Date().getTime();
+let distance = countDate - now;
+
+let days = Math.floor(distance / (1000*60*60*24));
+let hours = Math.floor((distance % (1000*60*60*24)) / (1000*60*60));
+let minutes = Math.floor((distance % (1000*60*60)) / (1000*60));
+
+document.getElementById("countdown").innerText=
+days+" Gün "+hours+" Saat "+minutes+" Dakika";
+
+},1000);
+</script>
+
+</body>
+</html>
